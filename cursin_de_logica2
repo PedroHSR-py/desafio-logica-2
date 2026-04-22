@@ -1,0 +1,38 @@
+vitorias = int(input("Qual seu número de vitórias? "))
+derrotas = int(input("Qual seu número de derrotas? "))
+rank = ""
+
+def calcular_pontos(vitorias, derrotas):
+    pontos = (vitorias) - (derrotas)
+    return pontos
+
+calcular_pontos = calcular_pontos(vitorias, derrotas)
+
+if calcular_pontos <= 10:
+    rank = "Ferro"
+    
+
+elif calcular_pontos > 10 and calcular_pontos <= 20:
+    rank = "Bronze"
+    
+
+elif calcular_pontos > 20 and calcular_pontos <= 50:
+    rank = "Prata"
+    
+
+elif calcular_pontos > 50 and calcular_pontos <= 80:
+    rank = "Ouro"
+    
+
+elif calcular_pontos > 80 and calcular_pontos <= 90:
+    rank = "Diamante"
+    
+
+elif calcular_pontos > 90 and calcular_pontos < 100:
+    rank = "Lendario"
+    
+
+else:
+    rank = "Imortal"
+
+print(f"O Herói tem de saldo de {calcular_pontos} está no nível de {rank}")
